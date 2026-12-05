@@ -1,0 +1,25 @@
+{
+  "features": [
+    "default",
+    "simd",
+    "simd-adler32",
+    "with-alloc"
+  ],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "module_name_overrides": {
+    "external_rust_crates_miniz_oxide_license": "external_rust_crates_miniz_oxide-0.8_license",
+    "libminiz_oxide": "libminiz_oxide_0_8"
+  },
+  "package": {
+    "miniz_oxide": {
+      "license_text": [
+        "LICENSE-APACHE.md"
+      ]
+    }
+  },
+  "workspace_excludes": [
+    "miniz_oxide_c_api",
+    "miniz_oxide_test"
+  ]
+}
